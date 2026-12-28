@@ -156,6 +156,10 @@ select{border:2px solid var(--ink);border-radius:12px;color:var(--ink);padding:1
 @media(max-width:850px){.merkit,#puu,#count,#countnote,#progress{display:none}main{grid-template-columns:minmax(0,1fr)}body{font-size:17px}main{padding-top:18px}article{padding:20px 0}.ylapalkki>div:first-child{flex-wrap:nowrap;min-height:56px}.ylapalkki .osio{font-size:.9rem;padding-left:12px;border:0}.ylapalkki .merkki{display:none}.ylapalkki .suoraan{font-size:.88rem;padding:4px 14px}}
 @media(max-width:480px){article{padding:18px 0}.avaus{aspect-ratio:16/9}#navigation button{flex:1}}
 @media print{.ylapalkki,aside{display:none}}
+/* Suurennettu kuvakaappaus: Sulje pysyy näkyvissä, ja kapealla näytöllä kuva on luettava mutta ei turhan leveä. */
+dialog>button{position:sticky;top:0;left:0;z-index:1}
+@media(max-width:850px){dialog img{width:960px}}
+@media(min-width:851px){dialog img{max-width:100%;height:auto}}
 </style></head>
 <body>
 <header><div class="wrap"><div class="brand"><i class="dot"></i>Osio 09: Asetukset ja oikeudet: samat säännöt kaikille koneille</div><span class="tag">Verkkokurssi</span></div></header>
