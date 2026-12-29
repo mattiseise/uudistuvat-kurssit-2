@@ -35,7 +35,7 @@ details{background:#fff;border-radius:16px;padding:14px 20px;margin:14px 0}summa
 @media(max-width:760px){.yla.kuvalla{grid-template-columns:minmax(0,1fr)}.yla .kuvitus{aspect-ratio:16/9;order:-1}.blokit a{grid-template-columns:44px minmax(0,1fr);padding:16px;gap:4px 14px;align-items:start}.blokit i{width:44px;height:44px}.blokit small{grid-column:2}h2{margin-top:48px}.palkki{position:static}}
 @media(max-width:480px){.palkki>div{gap:0 14px;flex-wrap:nowrap}.palkki a{font-size:.88rem;white-space:nowrap}.palkki a[href="#lisaa"]{display:none}}
 .liukuva{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.liukuva a{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:999px;background:var(--sand);color:var(--ink);font-weight:600;text-decoration:none}.liukuva a:hover{background:var(--yellow)}
-td code,li code,p code,h3{overflow-wrap:anywhere}button.nappi{border:0;font-family:inherit;cursor:pointer}.tiedosto{background:#fff;border-radius:20px;padding:22px 26px;margin:0 0 16px}.tiedosto h3{margin:0 0 6px}.tiedosto details{background:var(--sand)}.tiedosto pre{max-height:70vh}
+td code,li code,p code,h3{overflow-wrap:anywhere}button.nappi{border:0;font-family:inherit;cursor:pointer}.tiedosto{background:#fff;border-radius:20px;padding:22px 26px;margin:0 0 16px}.tiedosto h3{margin:0 0 6px}.tiedosto details{background:var(--sand)}.tiedosto pre{max-height:70vh}.lataus{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0}h2+.lataus{margin:0 0 18px}
 .aloita{overflow-wrap:anywhere}.aloita h2{margin:36px 0 12px}.aloita .polut{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:15px;margin:18px 0}.aloita article{display:flex;flex-direction:column;background:white;border:2px solid var(--ink);border-radius:18px;padding:22px;min-width:0}.aloita h3{margin:0 0 12px}.aloita p{margin:8px 0;max-width:76ch}.aloita ol{padding-left:22px;margin:6px 0 16px}.aloita li{margin-bottom:10px}.aloita article .nappi{margin-top:auto;align-self:start}.aloita article:nth-child(1){border-top:8px solid var(--blue)}.aloita article:nth-child(2){border-top:8px solid #23b485}.aloita article:nth-child(3){border-top:8px solid #f4bf19}</style></head><body><nav class="palkki" aria-label="Sivusto"><div><a class="merkki" href="index.html" aria-label="Järjestelmätuki, kurssin etusivu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7.500" rx="2"/><rect x="3" y="13.500" width="18" height="7.500" rx="2"/><path d="M7 6.800h.01M7 17.300h.01M12 6.800h5M12 17.300h5"/></svg><span>Järjestelmätuki</span></a></div></nav><header class="yla"><div><h1>Harjoitusympäristö</h1></div></header><main><article class="sivu"><p><strong>Pidä tämä sivu auki, kun teet tehtäviä.</strong> Täältä voit tarkistaa, kuka saa päättää muutoksista, milloin asiakkaan palvelun saa keskeyttää ja mitä koneita käytät harjoituksissa.</p>
 <p>Kaikki yritykset, henkilöt ja luvut ovat keksittyjä. Jos et löydä tarvitsemaasi tietoa, kirjaa, mitä oletat ja keneltä kysyisit asiaa.</p>
 <h2>Missä olet töissä?</h2>
@@ -189,7 +189,7 @@ td code,li code,p code,h3{overflow-wrap:anywhere}button.nappi{border:0;font-fami
 <li><strong>Lisää oma pääte jokaiseen nimeen</strong>, jonka luot: käyttäjiin, ryhmiin, profiileihin, käytäntöihin ja sovelluksiin. Pyydä pääte opettajalta. Jos se on <code>07</code>, ryhmä on <code>All Helsinki Devices 07</code> ja käyttäjä <code>mikki.hiiri07</code>. Tehtävissä nimet ovat ilman päätettä.</li>
 <li><strong>Käytä vain omia ryhmiäsi.</strong> Dynaaminen ryhmä kerää sääntönsä mukaan myös muiden koneet ja käyttäjät. Valitse siksi kohtaan <strong>Membership type</strong> arvo <strong>Assigned</strong> ja lisää ryhmään vain omat koneesi tai käyttäjäsi. Älä valitse kohteeksi kaikkia laitteita tai käyttäjiä.</li>
 <li><strong>Tunnista kone sarjanumerosta, älä nimestä.</strong> Muillakin voi olla kone <code>HEL-WI11-0001</code>. Katso oman koneesi numero PowerShellissä komennolla <code>(Get-CimInstance Win32_BIOS).SerialNumber</code>. Vertaa sitä Intunen numeroon joka kerta, ennen kuin valitset <strong>Wipe</strong> tai <strong>Delete</strong>. Jos numerot eivät ole samat, lopeta.</li>
-<li><strong>Älä muuta koko ympäristön asetuksia ilman opettajan lupaa.</strong> Sellainen on esimerkiksi <strong>MDM user scope</strong>. Älä myöskään muuta tai poista mitään, mitä et ole itse tehnyt.</li>
+<li><strong>Jätä koko ympäristöä koskevat asetukset opettajalle.</strong> Esimerkiksi <strong>MDM user scope</strong> määrää, keiden laitteet siirtyvät automaattisesti hallintaan. Älä muuta sitä edes vikaharjoituksessa. Älä myöskään muuta tai poista mitään, mitä et ole itse tehnyt.</li>
 </ol>
 <h2>Harjoitusympäristön käyttäjät</h2>
 <div class="taulu" tabindex="0" role="region" aria-label="Taulukko"><table>
@@ -251,8 +251,8 @@ td code,li code,p code,h3{overflow-wrap:anywhere}button.nappi{border:0;font-fami
 </tr>
 <tr>
 <td>Autopilot Managed</td>
-<td>dynaaminen laiteryhmä</td>
-<td>Autopilotiin rekisteröidyt laitteet</td>
+<td>Omassa ympäristössä dynaaminen, yhteisessä käsin ylläpidettävä ryhmä (Assigned)</td>
+<td>Yhteisessä ympäristössä vain oman pilotin laitteet. Lisää ne itse sarjanumeron tarkistuksen jälkeen.</td>
 </tr>
 <tr>
 <td>Helsinki East Users</td>
